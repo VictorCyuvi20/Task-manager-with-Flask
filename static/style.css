@@ -1,0 +1,188 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo global */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    padding: 20px;
+}
+
+/* Cabeçalho */
+h1 {
+    text-align: center;
+    color: #444;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Links padrão */
+a {
+    color: #555;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+a:hover {
+    color: #000;
+    text-decoration: underline;
+}
+
+/* Lista de tarefas */
+ul {
+    list-style-type: none;
+    margin: 0 auto;
+    padding: 0;
+    max-width: 700px;
+}
+
+/* Item da lista */
+li {
+    background: #fff;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+li:hover {
+    transform: scale(1.01);
+}
+
+/* Título da tarefa */
+li strong {
+    font-size: 1.1em;
+    color: #222;
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* Texto da descrição */
+li span.desc {
+    display: block;
+    color: #666;
+    font-size: 0.95em;
+    margin-bottom: 10px;
+}
+
+/* Status de concluída */
+li .done {
+    color: #4caf50;
+    font-weight: 600;
+}
+
+/* Botões de ação */
+li a {
+    margin-right: 12px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.9em;
+    transition: background 0.2s ease;
+}
+
+/* Botão de concluir */
+li a.complete {
+    color: #4caf50;
+    border: 1px solid #4caf50;
+}
+
+li a.complete:hover {
+    background: #4caf50;
+    color: #fff;
+}
+
+/* Botão de excluir */
+li a.delete {
+    color: #d9534f;
+    border: 1px solid #d9534f;
+}
+
+li a.delete:hover {
+    background: #d9534f;
+    color: #fff;
+}
+
+/* Botão de adicionar nova tarefa (topo da página) */
+.add-link {
+    display: block;
+    width: max-content;
+    margin: 0 auto 25px auto;
+    padding: 10px 16px;
+    background: #e0e0e0;
+    border-radius: 8px;
+    color: #333;
+    font-weight: 500;
+    transition: background 0.2s ease;
+}
+
+.add-link:hover {
+    background: #ccc;
+}
+
+/* Formulário */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+form label {
+    font-weight: 600;
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.95em;
+    background: #fafafa;
+    transition: border 0.2s ease;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #999;
+    outline: none;
+    background: #fff;
+}
+
+form button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #333;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    width: 100%;
+}
+
+form button:hover {
+    background-color: #555;
+}
+
+/* Link de voltar */
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #555;
+}
